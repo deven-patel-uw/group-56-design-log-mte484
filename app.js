@@ -62,12 +62,13 @@
     h.appendChild(el("h1", {}, [p.title + " – "]));
     h.querySelector("h1").appendChild(el("span", { class: "group" }, [p.group]));
     h.appendChild(el("p", { class: "members" }, [p.members.join(", ")]));
-    h.appendChild(
-      el("p", { class: "meta" }, [
-        el("span", { class: "src" }, [p.source]),
-        "  ·  " + fmtRange(p.rangeStart, p.rangeEnd)
-      ])
-    );
+
+    var metaParts = [];
+    if (p.source) metaParts.push(p.source);
+    if (p.rangeStart && p.rangeEnd) metaParts.push(fmtRange(p.rangeStart, p.rangeEnd));
+    if (metaParts.length) {
+      h.appendChild(el("p", { class: "meta" }, [metaParts.join("  ·  ")]));
+    }
   }
 
   function fmtRange(a, b) {

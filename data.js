@@ -1,5 +1,4 @@
 // Capstone Project Design Log – Group 56
-// Data extracted from the project SQL database export.
 // Edit this file to add or change entries; the site renders from it directly.
 
 window.DESIGN_LOG = {
@@ -7,9 +6,9 @@ window.DESIGN_LOG = {
     title: "Capstone Project Design Log",
     group: "Group 56",
     members: ["Aishwin Varghese", "Christopher Lam", "Deven Patel", "Tony Trieu"],
-    source: "Extracted from Project SQL Database",
-    rangeStart: "2026-09-21",
-    rangeEnd: "2026-11-29"
+    source: "",
+    rangeStart: "",
+    rangeEnd: ""
   },
   entries: [
     {
